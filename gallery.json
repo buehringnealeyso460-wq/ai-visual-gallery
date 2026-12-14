@@ -975,6 +975,21 @@
       "page": 1,
       "thumbnail": "media/video-covers/1795592235224-3827io.webp",
       "mobileThumbnail": "media/video-covers/1795592235224-3827io-mobile.webp"
+    },
+    {
+      "id": "urrpk77inc9mxmrs7vl",
+      "title": "《宁愿走过站也不要坐错站》",
+      "year": "2026",
+      "category": "影视作品",
+      "description": "",
+      "type": "video",
+      "kind": "short",
+      "production": "ai",
+      "provider": "bilibili",
+      "bvid": "BV189CDznEVh",
+      "page": 1,
+      "thumbnail": "media/video-covers/1797222343422-k7fbw3.webp",
+      "mobileThumbnail": "media/video-covers/1797222343422-k7fbw3-mobile.webp"
     }
   ]
 }
